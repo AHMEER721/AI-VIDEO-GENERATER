@@ -1,0 +1,5 @@
+{
+  "name": "Veo Video Generator",
+  "description": "Generate stunning videos from text prompts using Google's Veo 3 model. Choose between landscape and portrait aspect ratios to bring your creative ideas to life.",
+  "requestFramePermissions": []
+}
